@@ -1,3 +1,5 @@
+# Aplikacija za elektronske ispite i kvizove
+
 Kviz je zamišljen na način da ima dva korisnika: profesor i student. Pitanja su sljedeća:
 1. Da li želite da aplikacija bude na bosanskom ili engleskom jeziku?
 2. Da li želite da aplikacija počinje formom za prijavu profesor/student?
@@ -9,4 +11,13 @@ Kviz je zamišljen na način da ima dva korisnika: profesor i student. Pitanja s
 8. Da li želite da nakon kviza imate mogućnost restarta, tj. ponovnog pokušaja?
 
 Ukoliko imate još neke zahtjeve koji nisu pokriveni prethodnim pitanjima, molim Vas da ih napišete. 
+
+1. Poželjno je oboje.
+2. Da.
+3. Da.
+4. Da.
+5. Da.
+6. Ovo ostaviti profesoru na izbor za svaki kviz.
+7. Da, ali tada nema izmjene odgovora.
+8. Ovo ostaviti profesoru koji je kreirao kviz da odluči i tu postavku da odabere.
 
